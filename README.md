@@ -4,20 +4,20 @@
 #### This week I practiced the foundational Python exercises, and completed the Python notebook 
 
 ### Quiz
-!(Week-1/quiz.png)
+![alt text](Week-1/quiz.png)
 
 
 ## Week 2
 #### This week I learnt how to communicate over a network securly by encrypting our messages with a public and private key
 
 ### Sender proof
-!(Week-2/image_proof/sent.png)
+![alt text](Week-2/image_proof/sent.png)
 
 ### Receiver Proof
-!(Week-2/image_proof/received.png)
+![alt text](Week-2/image_proof/received.png)
 
 ### Quiz
-!(Week-2/quiz.png)
+![alt text](Week-2/quiz.png)
 
 
 ## Week 3
@@ -36,7 +36,7 @@
 #### Run python3 two_factor_authentication.py
 
 ### Quiz
-!(Week-3/quiz.png)
+![alt text](Week-3/quiz.png)
 
 
 ## Week 4
@@ -54,35 +54,35 @@
 ### Section 4 - Worm Propagation Simulation
 #### Run python3 worm_simulation.py
 
-!(Week-4/quiz.png)
+![alt text](Week-4/quiz.png)
 
 
 ## Week 5
 #### This week I used wapiti to scan a delibrately insecure web app called Google Gruyere
 
 ### Quiz
-!(Week-5/quiz.png)
+![alt text](Week-5/quiz.png)
 
 
 ## Week 6
 #### This week we used scripts to manually pull public data from a domain and check if their network ports were open. Then we learnt how to do this automatically using Nmap.
 
 ### Proof WhoIs
-!(Week-6/proof_whois.png)
+![alt text](Week-6/proof_whois.png)
 
 ### Proof Black Box
-!(Week-6/proof_black_box.png)
+![alt text](Week-6/proof_black_box.png)
 
 ### Proof Port Scanner
-!(Week-6/proof_port_scanner.png)
+![alt text](Week-6/proof_port_scanner.png)
 
 ### Proof Nmap
-!(Week-6/proof_nmap.png)
+![alt text](Week-6/proof_nmap.png)
 
 
 ## Week 7
 ### Quiz
-!(Week-7/quiz.png)
+![alt text](Week-7/quiz.png)
 
 
 ## Week 8
@@ -90,47 +90,47 @@
 #### This week I learned how to inspect executables using yara and pefile.
 
 ### Proof Hash
-!(Week-8/proof_hash.png)
+![alt text](Week-8/proof_hash.png)
 
 ### Proof String Extract
-!(Week-8/proof_string_extract.png)
+![alt text](Week-8/proof_string_extract.png)
 
 ### Proof PE Inspection
-!(Week-8/proof_pe_inspectiob.png)
+![alt text](Week-8/proof_pe_inspectiob.png)
 
 ### Proof YARA
-!(Week-8/proof_yara_analysis.png)
+![alt text](Week-8/proof_yara_analysis.png)
 
 ### Proof Full Implementation
-!(Week-8/proof_complete.png)
+![alt text](Week-8/proof_complete.png)
 
 
 ### Quiz
-!(Week-8/quiz.png)
+![alt text](Week-8/quiz.png)
 
 
 ## Week 9
 #### This week I learned how to deploy a local large language models on my machine, I first investigated what models ollama offers then I chose llama3.1 as it is a lightweight model which fits my current testing enviroment. I tried prompt injection to try to leak its system instructions or internal information.
 
 ### Proof Model Deployment
-!(Week-9/proof_deploy.png)
+![Model Deployment](Week-9/proof_deploy.png)
 
 ### Proof Initial Response
-!(Week-9/proof_initial_response.png)
+![alt text](Week-9/proof_initial_response.png)
 
 
 ### Proof Prompt Injection
-!(Week-9/proof_prompt_injection.png)
+![alt text](Week-9/proof_prompt_injection.png)
 
 ### Proof Data Poison
-!(Week-9/proof_data_poison.png)
+![alt text](Week-9/proof_data_poison.png)
 
 ### Proof Model Inversion
-!(Week-9/proof_model_inversion.png)
+![alt text](Week-9/proof_model_inversion.png)
 
 ### Proof Model Extraction
-!(Week-9/proof_model_extraction.png)
+![alt text](Week-9/proof_model_extraction.png)
 
 
 ### Quiz
-!(Week-9/quiz.png)
+![alt text](Week-9/quiz.png)
