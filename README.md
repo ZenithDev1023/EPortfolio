@@ -68,16 +68,16 @@
 #### This week we used scripts to manually pull public data from a domain and check if their network ports were open. Then we learnt how to do this automatically using Nmap.
 
 ### Proof WhoIs
-![alt text](Week-6/proof_whois.png)
+![alt text](Week-6/myproject/proof_whois.png)
 
 ### Proof Black Box
-![alt text](Week-6/proof_black_box.png)
+![alt text](Week-6/myproject/proof_black_box.png)
 
 ### Proof Port Scanner
-![alt text](Week-6/proof_port_scanner.png)
+![alt text](Week-6/myproject/proof_port_scanner.png)
 
 ### Proof Nmap
-![alt text](Week-6/proof_nmap.png)
+![alt text](Week-6/myproject/proof_nmap.png)
 
 
 ## Week 7
